@@ -27,7 +27,7 @@ pip install slack_sdk
 ```
 ## 4. Usage
 ```bash
-python snipe_parser.py --start "2026-02-25 23:00:00" --end "2026-02-25 23:15:00"
+python mortician.py --start "2026-02-25 23:00:00" --end "2026-02-25 23:15:00"
 ```
 
 ## 5. Output
