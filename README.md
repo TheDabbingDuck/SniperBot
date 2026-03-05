@@ -47,18 +47,17 @@ You only need to do this once.
 
 The script needs a Slack bot token and channel ID to work. These are stored in a file called `.env` that you need to create.
 
-1. In the SniperBot folder, find the file called `.env.example`.
-2. Make a copy of it and rename the copy to `.env` (remove the `.example` part).
-   You can do this from Command Prompt by pasting:
+1. In the SniperBot folder, create a new file called `.env`. You can do this from Command Prompt by pasting:
    ```
-   copy .env.example .env
+   notepad .env
    ```
-3. Open the `.env` file in Notepad (right-click > Open with > Notepad) and replace the placeholder values with your real Slack bot token and channel ID:
+   Notepad will ask if you want to create a new file — click **Yes**.
+2. Paste the following two lines into the file, replacing the placeholder values with your real Slack bot token and channel ID:
    ```
    SLACK_BOT_TOKEN=xoxb-your-actual-token-here
    CHANNEL_ID=C0YOUR0CHANNEL0ID
    ```
-4. Save and close the file.
+3. Save and close the file.
 
 **Do not share your `.env` file with anyone.** It contains your private Slack credentials.
 
